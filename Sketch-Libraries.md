@@ -18,7 +18,10 @@ Le librerie si possono attivare, disattivare o cancellare sempre dal pannello _p
 
 
 ### Aggiornare la libreria
-1. Se una libreria è stata modificata, apparirà una notifica all’avvio di Sketch. Nel pannello delle preferenze sarà visibile un pulsante contestuale di download per scaricare gli aggiornamenti. 
+
+Presta attenzione alla versione del file UI Kit: scarica quella più aggiornata e sovrascrivila alla copia che hai in locale. Per poter aggiornare in automatico i simboli, il file del Kit deve mantenere lo stesso nome di quando è  stato aggiunto come libreria.
+
+1. Se i simboli della libreria sono stati modificati, apparirà una notifica all’avvio di Sketch. Nel pannello delle preferenze sarà visibile un pulsante contestuale di download per scaricare gli aggiornamenti. 
 
     <img src="https://github.com/italia/design-ui-kit/blob/master/INSTRUCTIONS/preferences%20download.png" width="250"/>
 
@@ -30,8 +33,7 @@ Le librerie si possono attivare, disattivare o cancellare sempre dal pannello _p
 
 ***
 
-Presta attenzione alla versione del file UI Kit: scarica quella più aggiornata e sovrascrivila alla copia che hai in locale. Per poter aggiornare in automatico i simboli, il file del Kit deve mantenere lo stesso nome di quando è  stato aggiunto come libreria.
 
 
-***
+
 
