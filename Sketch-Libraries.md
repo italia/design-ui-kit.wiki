@@ -28,5 +28,7 @@ Le librerie si possono attivare, disattivare o cancellare sempre dal pannello _p
     <img src="https://github.com/italia/design-ui-kit/blob/master/INSTRUCTIONS/update%20symbol.png" width="430"/>
 
 
+***
 
+Presta attenzione alla versione del file UI Kit Master: scarica quella più aggiornata e sovrascrivila alla copia che hai in locale. In questo modo potrai aggiornare in automatico i simboli della libraria Master che hai utilizzato in più file.
 
