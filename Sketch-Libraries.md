@@ -30,5 +30,8 @@ Le librerie si possono attivare, disattivare o cancellare sempre dal pannello _p
 
 ***
 
-Presta attenzione alla versione del file UI Kit Master: scarica quella più aggiornata e sovrascrivila alla copia che hai in locale. In questo modo potrai aggiornare in automatico i simboli della libraria Master che hai utilizzato in più file.
+Presta attenzione alla versione del file UI Kit Master: scarica quella più aggiornata e sovrascrivila alla copia che hai in locale. In questo modo potrai aggiornare in automatico i simboli della libreria Master che hai utilizzato in più file.
+
+
+***
 
